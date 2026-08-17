@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_telecom_sql_missing_impute",
+  "source_file": "Telecom Company _ SAS.sas",
+  "source_blob_sha": "2a0482dfdaecda814f2b4fe33f7e56c0148e976b",
+  "source_commit": "a1358d2e877bddc3656d35723a556a916b9081af",
+  "notes": "The PROC SQL missing-value imputation (CREATE TABLE ... COALESCE(Age, mean(Age)), COALESCE(Sales, median(Sales)), ALTER TABLE ... DROP) plus the PROC MEANS / PROC UNIVARIATE / PROC FREQ descriptive block that follows, copied unmodified. Source built SaraNWF from a fixed-width file via a local LIBNAME; here a small inline DATALINES step reproduces the same columns with a few deliberately missing Age/Sales values so COALESCE has something to impute."
+}

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T13:40:00Z",
+  "_captured_run_id": "r_b4500512d129446183f3d91c1e5bc893",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA NWF",
+    "NOTE: Read 12 rows from DATALINES.",
+    "NOTE: Wrote NWF (12 rows, 10 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

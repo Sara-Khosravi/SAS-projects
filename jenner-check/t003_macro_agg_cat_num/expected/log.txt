@@ -1,0 +1,22 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA CUSTOMERS
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote CUSTOMERS (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset OUT_Province_Age has 6 observations and 7 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC MEANS
+NOTE: Output dataset OUT_Province_Sales has 6 observations and 7 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=OUT_Province_Age
+
+NOTE: PROC PRINT completed: 6 observations printed, 7 variables
+NOTE: PROC PRINT data=OUT_Province_Sales
+
+NOTE: PROC PRINT completed: 6 observations printed, 7 variables

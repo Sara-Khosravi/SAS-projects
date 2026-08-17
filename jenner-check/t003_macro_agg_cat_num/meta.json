@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_macro_agg_cat_num",
+  "source_file": "SARA_MACRO_ DATA ANALYSIS.sas",
+  "source_blob_sha": "8307a1897c3234e3bc83f16fab06df9a47902745",
+  "source_commit": "a1358d2e877bddc3656d35723a556a916b9081af",
+  "notes": "The %SARA_AGG_CAT_NUM macro (RELATION BETWEEN Continuous Vs. Categorical, via PROC MEANS with CLASS/VAR/OUTPUT AUTONAME) copied verbatim from the repo's macro library, which has no caller anywhere in the repo. This bundle adds a small mock CUSTOMERS dataset (Province/Age/Sales) and calls the macro exactly as the repo's other scripts do (e.g. %SARA_AGG_CAT_NUM (DSN = SARA_NWF, CLASS = Province, VAR = N_Age))."
+}

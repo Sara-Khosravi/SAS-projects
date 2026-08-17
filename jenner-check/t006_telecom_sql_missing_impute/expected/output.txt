@@ -1,0 +1,300 @@
+
+  Obs   acctno  goodcredit  province  dealertype  deactreason  rateplan          N_Age  N_Sales
+-----  -------  ----------  --------  ----------  -----------  --------  -------------  -------
+    1  ACC0001           1  ON        DL          NONPAY             12             34  1234.56
+    2  ACC0002           1  BC        DL                             15             45  1728.39
+    3  ACC0003           0  AB        AG          VOLUNTAR           12  42.8888888889   987.65
+    4  ACC0004           1  ON        AG                             20             51  3456.78
+    5  ACC0005           0  QC        DL          FRAUD              15             38      456
+    6  ACC0006           1  ON        DL                             12             62   5678.9
+    7  ACC0007           0  BC        AG          NONPAY             20             27   789.12
+    8  ACC0008           1  MB        DL                             12             41  1728.39
+    9  ACC0009           1  ON        AG          VOLUNTAR           15             33  2222.22
+   10  ACC0010           0  AB        DL                             20             55  3333.33
+
+                                                  The MEANS Procedure
+
+ Variable          N             Mean          Std Dev         Minimum          Maximum
+ --------------------------------------------------------------------------------------
+ goodcredit       10        0.6000000        0.5163978       0.0000000        1.0000000
+ rateplan         10       15.3000000        3.4976182      12.0000000       20.0000000
+ N_Age            10       42.8888889       10.7439331      27.0000000       62.0000000
+ N_Sales          10     2161.5340000     1592.7332461     456.0000000     5678.9000000
+ --------------------------------------------------------------------------------------
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  goodcredit
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                        0.600000    Sum Observations            6.000000
+Std Deviation               0.516398    Variance                    0.266667
+Skewness                   -0.484123    Kurtosis                   -2.276786
+Uncorrected SS              6.000000    Corrected SS                2.400000
+Coeff Variation            86.066297    Std Error Mean              0.163299
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      0.600000  Std Deviation  0.516398
+Median    1.000000  Variance       0.266667
+Mode      1.000000  Range          1.000000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.000000
+1%          0.000000
+5%          0.000000
+10%         0.000000
+25% Q1      0.000000
+50% Median  1.000000
+75% Q3      1.000000
+90%         1.000000
+95%         1.000000
+99%         1.000000
+100% Max    1.000000
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.000000         3  1.000000         2
+0.000000         5  1.000000         4
+0.000000         7  1.000000         6
+0.000000        10  1.000000         8
+1.000000         1  1.000000         9
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  3.674235    Pr > |t|    0.0051
+                                    Sign           M         3    Pr >= |M|   0.0312
+                                    Signed Rank    S      10.5    Pr >= |S|   0.0312
+
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  rateplan
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                       15.300000    Sum Observations          153.000000
+Std Deviation               3.497618    Variance                   12.233333
+Skewness                    0.544162    Kurtosis                   -1.512500
+Uncorrected SS           2451.000000    Corrected SS              110.100000
+Coeff Variation            22.860250    Std Error Mean              1.106044
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      15.300000  Std Deviation   3.497618
+Median    15.000000  Variance       12.233333
+Mode      12.000000  Range           8.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      12.000000
+1%          12.000000
+5%          12.000000
+10%         12.000000
+25% Q1      12.000000
+50% Median  15.000000
+75% Q3      20.000000
+90%         20.000000
+95%         20.000000
+99%         20.000000
+100% Max    20.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+12.000000         1  15.000000         5
+12.000000         3  15.000000         9
+12.000000         6  20.000000         4
+12.000000         8  20.000000         7
+15.000000         2  20.000000        10
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  13.83308    Pr > |t|    <.0001
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  N_Age
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                       42.888889    Sum Observations          428.888889
+Std Deviation              10.743933    Variance                  115.432099
+Skewness                    0.391438    Kurtosis                   -0.418228
+Uncorrected SS          19433.456790    Corrected SS             1038.888889
+Coeff Variation            25.050621    Std Error Mean              3.397530
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      42.888889  Std Deviation   10.743933
+Median    41.944444  Variance       115.432099
+Mode              .  Range           35.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      27.000000
+1%          27.000000
+5%          27.000000
+10%         30.000000
+25% Q1      34.000000
+50% Median  41.944444
+75% Q3      51.000000
+90%         58.500000
+95%         62.000000
+99%         62.000000
+100% Max    62.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+27.000000         7  42.888889         3
+33.000000         9  45.000000         2
+34.000000         1  51.000000         4
+38.000000         5  55.000000        10
+41.000000         8  62.000000         6
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  12.62355    Pr > |t|    <.0001
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  N_Sales
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                     2161.534000    Sum Observations        21615.340000
+Std Deviation            1592.733246    Variance              2536799.193204
+Skewness                    1.277905    Kurtosis                    1.510338
+Uncorrected SS        69553485.070400    Corrected SS          22831192.738840
+Coeff Variation            73.685320    Std Error Mean            503.666476
+
+             Basic Statistical Measures             
+
+Location               Variability                  
+--------  -----------  -------------  --------------
+Mean      2161.534000  Std Deviation     1592.733246
+Median    1728.390000  Variance       2536799.193204
+Mode      1728.390000  Range             5222.900000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min       456.000000
+1%           456.000000
+5%           456.000000
+10%          622.560000
+25% Q1       987.650000
+50% Median  1728.390000
+75% Q3      3333.330000
+90%         4567.840000
+95%         5678.900000
+99%         5678.900000
+100% Max    5678.900000
+
+            Extreme Observations            
+
+       Lowest                 Highest
+      Value       Obs        Value       Obs
+-----------  --------  -----------  --------
+ 456.000000         5  1728.390000         8
+ 789.120000         7  2222.220000         9
+ 987.650000         3  3333.330000        10
+1234.560000         1  3456.780000         4
+1728.390000         2  5678.900000         6
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  4.291598    Pr > |t|    0.0020
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+                                                    Summary of Sales
+
+                                                  The MEANS Procedure
+
+ Variable     N        Mean     Maximum     Minimum       Range      Median    Lower 95%    Upper 95%     Std Dev
+                                                                            CL for Mean   CL for Mean            
+ ----------------------------------------------------------------------------------------------------------------
+ N_Sales     10   2161.5340   5678.9000    456.0000   5222.9000   1728.3900    1022.1613    3300.9067   1592.7332
+ N_Age       10     42.8889     62.0000     27.0000     35.0000     41.9444      35.2031      50.5746     10.7439
+ ----------------------------------------------------------------------------------------------------------------
+
+                                                    Summary of Sales
+
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+GoodCredit    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+0                     4     40.00            4        40.00
+1                     6     60.00           10       100.00
+
+                                      Cumulative    Cumulative
+Province    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+AB                  2     20.00            2        20.00
+BC                  2     20.00            4        40.00
+MB                  1     10.00            5        50.00
+ON                  4     40.00            9        90.00
+QC                  1     10.00           10       100.00
+
+                                        Cumulative    Cumulative
+DealerType    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+AG                    4     40.00            4        40.00
+DL                    6     60.00           10       100.00
+
+                                         Cumulative    Cumulative
+DeactReason    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+FRAUD                  1     20.00            1        20.00
+NONPAY                 2     40.00            3        60.00
+VOLUNTAR               2     40.00            5       100.00
+
+                                      Cumulative    Cumulative
+RatePlan    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+12                  4     40.00            4        40.00
+15                  3     30.00            7        70.00
+20                  3     30.00           10       100.00

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_blackfriday_missing_value_cleanup",
+  "source_file": "SARA KHOSRAVI- BLACK FRIDAY- SAS.sas",
+  "source_blob_sha": "406fc23b0ce4377c19200076801b12588d6bcf34",
+  "source_commit": "a1358d2e877bddc3656d35723a556a916b9081af",
+  "notes": "Missing-value analysis block: PROC FORMAT ($MISSFMT/MISSFMT), the missing-value PROC FREQ over _CHAR_/_NUMERIC_, and METHOD2's numeric fill of Product_Category_2/3, copied unmodified. Source built SARA.BlackFriday via PROC IMPORT from a bundled CSV through a local LIBNAME; here an inline DATALINES DATA step reproduces the same 12 columns (User_ID..Purchase) so no external file or LIBNAME is needed."
+}

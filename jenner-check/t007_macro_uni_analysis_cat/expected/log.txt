@@ -1,0 +1,17 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA CUSTOMERS
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote CUSTOMERS (12 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to THIS IS FREQUENCY OF City_Category FOR CUSTOMERS.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to THIS IS VERTICAL BARCHART OF City_Category FOR CUSTOMERS.
+NOTE: PROC SGPLOT data=CUSTOMERS
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
