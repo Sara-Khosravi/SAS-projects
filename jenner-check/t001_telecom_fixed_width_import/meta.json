@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_telecom_fixed_width_import",
+  "source_file": "Telecom Company _ SAS.sas",
+  "source_blob_sha": "2a0482dfdaecda814f2b4fe33f7e56c0148e976b",
+  "source_commit": "a1358d2e877bddc3656d35723a556a916b9081af",
+  "notes": "Fixed-width INFILE/INPUT block (Acctno/Actdt/Deactdt/DeactReason/GoodCredit/RatePlan/DealerType/Age/Province/Sales) plus the dedup PROC SORT, PROC MEANS, PROC PRINT, PROC CONTENTS, and PROC FREQ that follow it, copied unmodified. The source read from a Windows path via a local LIBNAME; here INFILE points at inline DATALINES built to the exact same column layout instead of a bundled file, since the runner only ever uploads script text."
+}

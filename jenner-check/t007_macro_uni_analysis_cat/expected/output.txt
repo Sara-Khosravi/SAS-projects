@@ -1,0 +1,12 @@
+                                    THIS IS FREQUENCY OF City_Category FOR CUSTOMERS
+
+                                                   The FREQ Procedure
+
+                                           Cumulative    Cumulative
+City_Category    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+A                        5     41.67            5        41.67
+B                        4     33.33            9        75.00
+C                        3     25.00           12       100.00
+                                THIS IS VERTICAL BARCHART OF City_Category FOR CUSTOMERS
+

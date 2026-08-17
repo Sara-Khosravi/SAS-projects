@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_macro_anova_cat_num",
+  "source_file": "SARA_MACRO_ DATA ANALYSIS.sas",
+  "source_blob_sha": "8307a1897c3234e3bc83f16fab06df9a47902745",
+  "source_commit": "a1358d2e877bddc3656d35723a556a916b9081af",
+  "notes": "The %SARA_ANOVA_CAT_NUM macro (PROC ANOVA + MEANS/Scheffe test for independence between a continuous and categorical variable) copied verbatim from the repo's macro library, which has no caller anywhere in the repo. Mock Occupation/Purchase data added; macro called exactly as the repo's other scripts do (e.g. %SARA_ANOVA_CAT_NUM (DSN=SARA.BlackFriday_C, CLASS=Age, VAR=Purchase))."
+}

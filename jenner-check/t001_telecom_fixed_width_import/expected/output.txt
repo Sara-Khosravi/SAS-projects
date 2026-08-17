@@ -1,0 +1,98 @@
+                                             Summary of New_Wireless_Fixed
+
+                                                  The MEANS Procedure
+
+ Variable       NN Miss        Mean     Maximum     Minimum       Range      Median    Lower 95%    Upper 95%     Std Dev
+                                                                                    CL for Mean   CL for Mean            
+ ------------------------------------------------------------------------------------------------------------------------
+ Actdt         12     0  21884.5833  22198.0000  21564.0000    634.0000  21901.5000   21754.0396   22015.1271    205.4611
+ Deactdt       12     0  21884.5833  22198.0000  21564.0000    634.0000  21901.5000   21754.0396   22015.1271    205.4611
+ GoodCredit    12     0      0.6667      1.0000      0.0000      1.0000      1.0000       0.3538       0.9795      0.4924
+ RatePlan      12     0     15.0000     20.0000     12.0000      8.0000     15.0000      12.9014      17.0986      3.3029
+ Age           12     0     40.5000     62.0000     24.0000     38.0000     39.5000      32.9895      48.0105     11.8206
+ Sales         12     0   2216.5908   5678.0000    456.0000   5222.0000   1728.0000    1145.2361    3287.9455   1686.1911
+ ------------------------------------------------------------------------------------------------------------------------
+
+                                             Summary of New_Wireless_Fixed
+
+
+    Acctno       Actdt     Deactdt  DeactReason  GoodCredit  RatePlan  DealerType  Age  Province      Sales
+----------  ----------  ----------  -----------  ----------  --------  ----------  ---  --------  ---------
+ACC0000001  01/15/2019  01/15/2019  NONPAY                1        12  DL           34  ON        $1,234.00
+ACC0000002  03/22/2019  03/22/2019                        1        15  DL           45  BC        $2,345.00
+ACC0000003  05/02/2019  05/02/2019  VOLUNTAR              0        12  AG           29  AB          $987.65
+ACC0000004  07/18/2019  07/18/2019                        1        20  AG           51  ON        $3,456.00
+ACC0000005  09/09/2019  09/09/2019  FRAUD                 0        15  DL           38  QC          $456.00
+ACC0000006  11/11/2019  11/11/2019                        1        12  DL           62  ON        $5,678.00
+ACC0000007  01/25/2020  01/25/2020  NONPAY                0        20  AG           27  BC          $789.12
+ACC0000008  02/29/2020  02/29/2020                        1        12  DL           41  MB        $1,000.00
+ACC0000009  04/14/2020  04/14/2020  VOLUNTAR              1        15  AG           33  ON        $2,222.00
+ACC0000010  06/06/2020  06/06/2020                        0        20  DL           55  AB        $3,333.00
+ACC0000011  08/08/2020  08/08/2020  NONPAY                1        12  AG           47  ON          $654.32
+ACC0000012  10/10/2020  10/10/2020                        1        15  DL           24  QC        $4,444.00
+
+                                             Summary of New_Wireless_Fixed
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: NWF
+Observations:  12
+Variables:     10
+
+Variables (in alphabetical order):
+
+  #  Variable     Type    Len  Format      Label
+---  -----------  ----  -----  ----------  -----
+  1  Acctno       Char     13              
+  2  Actdt         Num      8  MMDDYY10.   
+  3  Age           Num      8              
+  4  Deactdt       Num      8  MMDDYY10.   
+  5  DeactReason  Char      8              
+  6  DealerType   Char      2              
+  7  GoodCredit    Num      8              
+  8  Province     Char      2              
+  9  RatePlan      Num      8              
+ 10  Sales         Num      8  DOLLAR11.2  
+
+-------------------------------------------------------------------------------
+
+                                             Summary of New_Wireless_Fixed
+
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+GoodCredit    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+0                     4     33.33            4        33.33
+1                     8     66.67           12       100.00
+
+                                      Cumulative    Cumulative
+Province    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+AB                  2     16.67            2        16.67
+BC                  2     16.67            4        33.33
+MB                  1      8.33            5        41.67
+ON                  5     41.67           10        83.33
+QC                  2     16.67           12       100.00
+
+                                        Cumulative    Cumulative
+DealerType    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+AG                    5     41.67            5        41.67
+DL                    7     58.33           12       100.00
+
+                                         Cumulative    Cumulative
+DeactReason    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+FRAUD                  1     16.67            1        16.67
+NONPAY                 3     50.00            4        66.67
+VOLUNTAR               2     33.33            6       100.00
+
+                                      Cumulative    Cumulative
+RatePlan    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+12                  5     41.67            5        41.67
+15                  4     33.33            9        75.00
+20                  3     25.00           12       100.00

@@ -1,0 +1,80 @@
+                                              Null Values in all variables
+
+                                                   The FREQ Procedure
+
+Product_ID     Frequency    Percent
+------------------------------------
+NOT MISSING           10    100.00
+
+Gender         Frequency    Percent
+------------------------------------
+NOT MISSING           10    100.00
+
+Age            Frequency    Percent
+------------------------------------
+NOT MISSING           10    100.00
+
+City_Category    Frequency    Percent
+--------------------------------------
+NOT MISSING             10    100.00
+
+Stay_In_Current_City_Years    Frequency    Percent
+---------------------------------------------------
+NOT MISSING                          10    100.00
+
+User_ID        Frequency    Percent
+------------------------------------
+NOT MISSING           10    100.00
+
+Occupation     Frequency    Percent
+------------------------------------
+NOT MISSING           10    100.00
+
+Marital_Status    Frequency    Percent
+---------------------------------------
+NOT MISSING              10    100.00
+
+Product_Category_1    Frequency    Percent
+-------------------------------------------
+NOT MISSING                  10    100.00
+
+Product_Category_2    Frequency    Percent
+-------------------------------------------
+.                             5     50.00
+NOT MISSING                   5     50.00
+
+Product_Category_3    Frequency    Percent
+-------------------------------------------
+.                             7     70.00
+NOT MISSING                   3     30.00
+
+Purchase       Frequency    Percent
+------------------------------------
+NOT MISSING           10    100.00
+                                              Null Values in all variables
+
+
+  Obs  User_ID  Product_ID  Gender    Age  Occupation  City_Category  Stay_In_Current_City_Years  Marital_Status  Product_Category_1  Product_Category_2  Product_Category_3  Purchase
+-----  -------  ----------  ------  -----  ----------  -------------  --------------------------  --------------  ------------------  ------------------  ------------------  --------
+    1  1000001  P00069042   F       0-17           10  A              2                                        0                   3                   8                  16      8370
+    2  1000001  P00248942   F       0-17           10  A              2                                        0                   1                   6                  14     15200
+    3  1000001  P00087842   F       0-17           10  A              2                                        0                  12                   8                  16      1422
+    4  1000002  P00285442   M       55+            16  C              4+                                       0                   8                   8                  16      7969
+    5  1000003  P00193542   M       26-35          15  A              3                                        0                   1                   2                  16     15227
+    6  1000004  P00184942   M       46-50           7  B              2                                        1                   1                   8                  17     19215
+    7  1000004  P00346142   M       46-50           7  B              2                                        1                   1                  15                  16     15854
+    8  1000005  P0097242X   M       26-35          20  A              1                                        1                   8                   8                  16     15665
+    9  1000006  P00274942   F       26-35           9  A              1                                        0                   5                   8                  16      5378
+   10  1000007  P00364942   F       36-45           1  B              4+                                       1                   1                   2                  16     13055
+
+                                              Null Values in all variables
+
+                                                  The MEANS Procedure
+
+ Variable                  N   N Miss     Minimum           Mean         Median     Std Dev     Maximum
+ ------------------------------------------------------------------------------------------------------
+ Product_Category_2       10        0        2.00           7.30           8.00        3.65       15.00
+ Product_Category_3       10        0       14.00          15.90          16.00        0.74       17.00
+ Purchase                 10        0     1422.00       11735.50       14127.50     5642.89    19215.00
+ ------------------------------------------------------------------------------------------------------
+

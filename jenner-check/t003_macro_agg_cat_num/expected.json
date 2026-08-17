@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-17T13:50:00Z",
+  "_captured_run_id": "r_834dcd2465884841b002117c0e8a925b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote CUSTOMERS (10 rows, 3 columns).",
+    "NOTE: Output dataset OUT_Province_Age has 6 observations and 7 variables.",
+    "NOTE: Output dataset OUT_Province_Sales has 6 observations and 7 variables."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

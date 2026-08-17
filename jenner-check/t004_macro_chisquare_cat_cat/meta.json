@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_macro_chisquare_cat_cat",
+  "source_file": "SARA_MACRO_ DATA ANALYSIS.sas",
+  "source_blob_sha": "8307a1897c3234e3bc83f16fab06df9a47902745",
+  "source_commit": "a1358d2e877bddc3656d35723a556a916b9081af",
+  "notes": "The %SARA_CHSQUARE_CAT_CAT macro (RELATIONSHIP BETWEEN two categorical variables, via PROC FREQ chisq + freqplot) from the repo's macro library, which has no caller anywhere in the repo. One fix applied: the source's trailing 'ods graphics off' statement is missing its terminating semicolon; added it (a typo fix, not a logic change) so the macro parses. Mock Province/GoodCredit data added; macro called exactly as the repo's other scripts do."
+}
